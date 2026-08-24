@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import LegalContent from '../../../components/LegalContent.astro';
+
+const updated = '24 de agosto de 2026';
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout
+  title="Soporte — SayPay"
+  description="Soporte y contacto para SayPay."
+>
+  <LegalContent title="Soporte" appName="SayPay" appSlug="saypay" updated={updated}>
+    <p>
+      ¿Necesitas ayuda con SayPay? Aquí encontrarás las formas de contacto y recursos útiles.
+    </p>
+
+    <h2>Información de la aplicación</h2>
+    <ul>
+      <li><strong>Nombre:</strong> SayPay</li>
+      <li><strong>Versión:</strong> 1.0.0</li>
+      <li><strong>Desarrollador:</strong> mastersuaw</li>
+      <li><strong>Identificador:</strong> com.recordatoriopago.mastersuaw</li>
+      <li><strong>Plataformas:</strong> iOS 17+, Android</li>
+      <li>
+        <strong>Repositorio:</strong>
+        <a href="https://github.com/mastersuaw/saypay" target="_blank" rel="noopener noreferrer"
+          >github.com/mastersuaw/saypay</a
+        >
+      </li>
+    </ul>
+
+    <h2>Contacto</h2>
+    <div class="support-card">
+      <p>
+        <strong>Correo de soporte:</strong>
+        <a href="mailto:mastersuaw.dev@gmail.com">mastersuaw.dev@gmail.com</a>
+      </p>
+    </div>
+
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Necesito crear una cuenta?</h3>
+    <p>
+      No. SayPay funciona sin registro. Todos los datos se guardan localmente en tu dispositivo.
+    </p>
+
+    <h3>¿Cómo creo un pago por voz?</h3>
+    <p>
+      Toca «Crear por voz», habla el pago (por ejemplo, nombre, monto y fecha) y confirma los datos
+      detectados. También puedes usar Siri con frases como «próximos pagos en SayPay» o «recuérdame
+      un pago en SayPay».
+    </p>
+
+    <h3>¿Por qué no suenan las alarmas?</h3>
+    <p>
+      Verifica que las notificaciones estén activadas para SayPay en Ajustes del sistema. En Android
+      12+ puede hacer falta el permiso de alarmas exactas para máxima precisión.
+    </p>
+
+    <h3>¿Qué incluye SayPay Pro?</h3>
+    <p>
+      Pagos activos ilimitados, exportación CSV/PDF, categorías personalizadas, widgets, estadísticas
+      avanzadas y voz avanzada. Producto IAP: com.recordatoriopago.mastersuaw.pro.
+    </p>
+
+    <h3>¿Mis datos están en la nube?</h3>
+    <p>
+      No en la versión actual. Los pagos viven en SwiftData (iOS) o Room (Android) en tu dispositivo.
+    </p>
+
+    <h3>Enlaces legales</h3>
+    <ul>
+      <li><a href={`${base}legal/saypay/privacidad`}>Política de privacidad</a></li>
+      <li><a href={`${base}legal/saypay/terminos`}>Términos y condiciones</a></li>
+    </ul>
+  </LegalContent>
+</BaseLayout>

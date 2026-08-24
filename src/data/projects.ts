@@ -526,6 +526,50 @@ export const projects: Project[] = [
       },
     },
   },
+  {
+    slug: 'saypay',
+    name: 'SayPay',
+    tagline: 'Nunca olvides un pago: recordatorios por voz y alertas locales',
+    description:
+      'App nativa dual (iOS SwiftUI + Android Jetpack Compose) para registrar y recordar pagos con voz, notificaciones locales y datos 100% en el dispositivo. Dashboard con totales RD$/US$, pagos únicos o recurrentes, historial, estadísticas, widgets y bloqueo opcional. Freemium (10 pagos activos) con SayPay Pro para pagos ilimitados, export CSV/PDF, categorías personalizadas y voz avanzada. Sin backend ni sincronización en la nube en v1.',
+    bundleId: 'com.recordatoriopago.mastersuaw',
+    version: '1.0.0',
+    platforms: ['iOS 17+', 'Android'],
+    icon: `${BASE}images/apps/saypay.png`,
+    features: [
+      'Dashboard con totales RD$ / US$ y próximos pagos en 7 días',
+      'Crear pago manual o por voz (STT nativo + parser ES + confirmación)',
+      'Pagos únicos o recurrentes, categorías y marcas de suscripción',
+      'Marcar pagado, posponer y alarmas locales multi-alerta',
+      'Historial, calendario en Pagos y estadísticas',
+      'Widgets de pantalla de inicio (iOS WidgetKit / Android Glance)',
+      'Atajos Siri / App Intents: próximos pagos y crear recordatorio por voz',
+      'Bloqueo opcional con Face ID, código del dispositivo o PIN de la app',
+      'Freemium: 10 pagos activos gratis; Pro con pagos ilimitados y export CSV/PDF',
+      'Idiomas: español, inglés, francés, portugués (BR) y árabe',
+      'Offline y privado: SwiftData (iOS) / Room (Android); sin cuenta ni backend en v1',
+    ],
+    stack: ['SwiftUI', 'Jetpack Compose', 'SwiftData', 'Room', 'WidgetKit', 'StoreKit', 'Play Billing'],
+    repoUrl: 'https://github.com/mastersuaw/saypay',
+    stores: {},
+    legal: {
+      privacy: {
+        type: 'internal',
+        url: `${BASE}legal/saypay/privacidad`,
+        label: 'Política de privacidad',
+      },
+      terms: {
+        type: 'internal',
+        url: `${BASE}legal/saypay/terminos`,
+        label: 'Términos y condiciones',
+      },
+      support: {
+        type: 'internal',
+        url: `${BASE}legal/saypay/soporte`,
+        label: 'Soporte',
+      },
+    },
+  },
 ];
 
 export function getProjectBySlug(slug: string): Project | undefined {
