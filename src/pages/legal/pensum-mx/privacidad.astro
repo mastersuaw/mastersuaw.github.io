@@ -2,7 +2,8 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import LegalContent from '../../../components/LegalContent.astro';
 
-const updated = '19 de julio de 2026';
+const updated = '5 de septiembre de 2026';
+const base = import.meta.env.BASE_URL;
 ---
 
 <BaseLayout
@@ -49,12 +50,56 @@ const updated = '19 de julio de 2026';
         <strong>Progreso académico</strong> (estado de tus materias) asociado a tu cuenta, para
         sincronizarlo entre dispositivos.
       </li>
+      <li>
+        Si eres suscriptor Pro autenticado, pueden sincronizarse en la nube adjuntos de tareas
+        asociados a tu cuenta.
+      </li>
     </ul>
 
-    <h3>Datos técnicos</h3>
+    <h3>Suscripciones y compras in-app</h3>
+    <ul>
+      <li>
+        Las suscripciones de <strong>PensumMX Pro</strong> en iOS se procesan mediante
+        <strong>Apple App Store (StoreKit)</strong>. En Android, mediante Google Play Billing.
+      </li>
+      <li>
+        <strong>No recibimos ni almacenamos datos de tarjeta, cuenta bancaria ni métodos de pago.</strong>
+        Apple (o Google) gestiona el cobro según sus propias políticas.
+      </li>
+      <li>
+        Apple puede tratar datos relacionados con la compra (por ejemplo, identificador de Apple ID,
+        historial de transacciones, país o región de la tienda y estado de la suscripción) conforme a
+        la
+        <a
+          href="https://www.apple.com/legal/privacy/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Política de privacidad de Apple
+        </a>.
+      </li>
+      <li>
+        Usamos <strong>RevenueCat</strong> para validar recibos y sincronizar el estado de
+        suscripción con nuestros servidores. RevenueCat no recibe tus datos de pago. Consulta la
+        <a
+          href="https://www.revenuecat.com/privacy"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          política de privacidad de RevenueCat
+        </a>.
+      </li>
+      <li>
+        Conservamos el estado de entitlement Pro asociado a tu cuenta, no el detalle de tu método de
+        pago.
+      </li>
+    </ul>
+
+    <h3>Datos técnicos y publicidad</h3>
     <p>
-      No usamos identificadores de publicidad ni rastreamos tu actividad entre apps. La app no incluye
-      anuncios ni SDKs de rastreo publicitario en su versión actual.
+      No rastreamos tu actividad entre apps con fines publicitarios propios. En la versión gratuita,
+      la app puede mostrar anuncios cuando la configuración remota lo habilite. Los suscriptores
+      <strong>PensumMX Pro</strong> no ven anuncios.
     </p>
 
     <h2>3. Para qué usamos los datos</h2>
@@ -62,16 +107,25 @@ const updated = '19 de julio de 2026';
       <li>Autenticarte y mantener tu sesión.</li>
       <li>Guardar y sincronizar tu progreso académico entre tus dispositivos.</li>
       <li>Mostrarte la malla curricular de tu universidad y carrera.</li>
+      <li>Activar, restaurar y mantener el acceso a funciones de suscripción Pro.</li>
       <li>Mantener y mejorar el funcionamiento de la app.</li>
     </ul>
     <p><strong>No vendemos, alquilamos ni comercializamos tus datos personales.</strong></p>
 
     <h2>4. Servicios de terceros</h2>
-    <p>
-      Los datos de cuentas y progreso sincronizado se almacenan en <strong>Supabase</strong> (backend
-      en la nube), con conexión cifrada (HTTPS/TLS) y control de acceso por usuario (Row Level
-      Security). Supabase actúa como encargado del tratamiento y no usa tus datos para fines propios.
-    </p>
+    <ul>
+      <li>
+        <strong>Supabase:</strong> cuentas y progreso sincronizado, con conexión cifrada (HTTPS/TLS)
+        y control de acceso por usuario (Row Level Security).
+      </li>
+      <li>
+        <strong>Apple App Store / StoreKit</strong> (iOS) y <strong>Google Play Billing</strong>
+        (Android): procesamiento de pagos de suscripción.
+      </li>
+      <li>
+        <strong>RevenueCat:</strong> validación de compras y estado de suscripción.
+      </li>
+    </ul>
 
     <h2>5. Conservación</h2>
     <ul>
@@ -80,13 +134,18 @@ const updated = '19 de julio de 2026';
         datos de la app.
       </li>
       <li>Datos de cuenta: mientras tu cuenta exista. Puedes solicitar su eliminación.</li>
+      <li>
+        Estado de suscripción: mientras sea necesario para prestar el servicio Pro y cumplir
+        obligaciones legales o de la tienda.
+      </li>
     </ul>
 
     <h2>6. Tus derechos</h2>
     <p>
       Puedes solicitar acceso, corrección o eliminación de tus datos, así como la eliminación de tu
       cuenta. Al eliminar tu cuenta se borran tu perfil y tu progreso sincronizado de nuestros
-      servidores.
+      servidores. La cancelación de una suscripción se gestiona en la tienda (App Store o Google
+      Play), no elimina automáticamente tu cuenta de Pensum MX.
     </p>
 
     <h2>7. Menores de edad</h2>
@@ -111,7 +170,12 @@ const updated = '19 de julio de 2026';
     <p>
       Para consultas sobre privacidad, escribe a
       <a href="mailto:soporte@mipensum.app">soporte@mipensum.app</a> o visita la página de
-      <a href={`${import.meta.env.BASE_URL}legal/pensum-mx/soporte`}>soporte de Pensum MX</a>.
+      <a href={`${base}legal/pensum-mx/soporte`}>soporte de Pensum MX</a>.
+    </p>
+    <p>
+      También puedes consultar los
+      <a href={`${base}legal/pensum-mx/terminos`}>Términos y condiciones</a> (incluidas las
+      condiciones de suscripción).
     </p>
   </LegalContent>
 </BaseLayout>

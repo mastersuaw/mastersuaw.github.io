@@ -2,12 +2,13 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import LegalContent from '../../../components/LegalContent.astro';
 
-const updated = '19 de julio de 2026';
+const updated = '5 de septiembre de 2026';
+const base = import.meta.env.BASE_URL;
 ---
 
 <BaseLayout
   title="Términos y condiciones — Pensum MX"
-  description="Términos y condiciones de uso de Pensum MX."
+  description="Términos y condiciones de uso de Pensum MX, incluidos los de suscripciones auto-renovables."
 >
   <LegalContent
     title="Términos y condiciones"
@@ -17,14 +18,16 @@ const updated = '19 de julio de 2026';
   >
     <p>
       Al descargar o utilizar <strong>Pensum MX</strong>, aceptas los siguientes términos y
-      condiciones.
+      condiciones (EULA). Estos términos incluyen las condiciones de las suscripciones
+      auto-renovables.
     </p>
 
     <h2>1. Descripción del servicio</h2>
     <p>
       Pensum MX es una aplicación para estudiantes que permite consultar la malla curricular (plan de
       estudios) de universidades mexicanas y llevar el control del progreso académico personal. El
-      servicio se proporciona "tal cual" para uso personal.
+      servicio se proporciona "tal cual" para uso personal. Incluye funciones gratuitas y una
+      suscripción opcional <strong>PensumMX Pro</strong>.
     </p>
 
     <h2>2. Información referencial</h2>
@@ -44,6 +47,7 @@ const updated = '19 de julio de 2026';
       <li>Utilizar la app con fines ilegales o que infrinjan derechos de terceros</li>
       <li>Redistribuir la aplicación sin autorización del desarrollador</li>
       <li>Presentar la app como fuente oficial de ninguna universidad</li>
+      <li>Eludir límites técnicos o el paywall de funciones Pro</li>
     </ul>
 
     <h2>4. Modo invitado y cuenta</h2>
@@ -53,14 +57,78 @@ const updated = '19 de julio de 2026';
       confidencialidad de tus credenciales.
     </p>
 
-    <h2>5. Propiedad intelectual</h2>
+    <h2>5. Suscripciones auto-renovables (PensumMX Pro)</h2>
     <p>
-      Pensum MX, su diseño, código y contenido propio son propiedad de mastersuaw. Los datos de planes
-      de estudio pertenecen a las respectivas universidades; la app los presenta con fines
+      Pensum MX ofrece suscripciones <strong>auto-renovables</strong> a través de la App Store de
+      Apple (StoreKit) y, en Android, de Google Play. El título del servicio de pago es
+      <strong>PensumMX Pro</strong>. Usa el mismo modelo de productos IAP que el resto de apps
+      Pensum (<code>pensum_pro_monthly</code> / <code>pensum_pro_annual</code>).
+    </p>
+
+    <h3>Productos y duración</h3>
+    <ul>
+      <li>
+        <strong>PensumMX Pro Mensual</strong> (ID: <code>pensum_pro_monthly</code>) — duración de
+        <strong>1 mes</strong>.
+      </li>
+      <li>
+        <strong>PensumMX Pro Anual</strong> (ID: <code>pensum_pro_annual</code>) — duración de
+        <strong>1 año</strong>.
+      </li>
+    </ul>
+
+    <h3>Precio</h3>
+    <p>
+      El precio se muestra en la App Store / Google Play y dentro de la app en el momento de la
+      compra. Puede variar según el país o región de la tienda.
+    </p>
+
+    <h3>Qué incluye Pro</h3>
+    <p>
+      Entre otras, las funciones Pro pueden incluir experiencia sin anuncios, sincronización en la
+      nube de adjuntos de tareas (con cuenta) y acceso a funciones exclusivas para suscriptores. El
+      conjunto exacto se describe en el paywall de la app.
+    </p>
+
+    <h3>Condiciones de cobro y renovación (Apple / App Store)</h3>
+    <ul>
+      <li>El pago se carga a tu <strong>Apple ID</strong> al confirmar la compra.</li>
+      <li>
+        La suscripción se <strong>renueva automáticamente</strong> salvo que la canceles al menos
+        <strong>24 horas</strong> antes del final del periodo actual.
+      </li>
+      <li>
+        Tu cuenta se cobrará por la renovación en las <strong>24 horas anteriores</strong> al final
+        del periodo vigente, al precio de renovación entonces vigente en la tienda.
+      </li>
+      <li>
+        Puedes <strong>gestionar o cancelar</strong> la suscripción en los ajustes de tu cuenta de
+        Apple tras la compra (Ajustes → Suscripciones).
+      </li>
+    </ul>
+
+    <h3>Periodo de prueba (si aplica)</h3>
+    <p>
+      Si se ofrece un periodo de prueba gratuito u oferta introductoria, cualquier parte no utilizada
+      se <strong>pierde</strong> al comprar una suscripción a ese mismo servicio, cuando corresponda
+      según las reglas de la tienda.
+    </p>
+
+    <h3>Política de privacidad y estos términos</h3>
+    <p>
+      Consulta la
+      <a href={`${base}legal/pensum-mx/privacidad`}>Política de privacidad</a>. Al suscribirte,
+      también aceptas estos Términos y condiciones.
+    </p>
+
+    <h2>6. Propiedad intelectual</h2>
+    <p>
+      Pensum MX, su diseño, código y contenido propio son propiedad de mastersuaw. Los datos de
+      mallas curriculares pertenecen a las respectivas universidades; la app los presenta con fines
       informativos.
     </p>
 
-    <h2>6. Datos y responsabilidad</h2>
+    <h2>7. Datos y responsabilidad</h2>
     <p>
       En modo invitado, tus datos se almacenan localmente. Con cuenta, el progreso sincronizado se
       guarda en servidores de Supabase. Eres responsable de la exactitud del progreso que registras.
@@ -68,30 +136,30 @@ const updated = '19 de julio de 2026';
       desinstalación.
     </p>
 
-    <h2>7. Exclusión de garantías</h2>
+    <h2>8. Exclusión de garantías</h2>
     <p>
       La aplicación se ofrece sin garantías de ningún tipo, expresas o implícitas. No garantizamos que
-      la información de las mallas esté siempre actualizada ni que el servicio esté libre de errores o
+      la información de mallas esté siempre actualizada ni que el servicio esté libre de errores o
       interrupciones.
     </p>
 
-    <h2>8. Limitación de responsabilidad</h2>
+    <h2>9. Limitación de responsabilidad</h2>
     <p>
       En la máxima medida permitida por la ley, mastersuaw no será responsable por daños indirectos,
       incidentales o consecuentes derivados del uso de la aplicación, incluidas decisiones académicas
       basadas en la información mostrada.
     </p>
 
-    <h2>9. Modificaciones</h2>
+    <h2>10. Modificaciones</h2>
     <p>
       Podemos actualizar estos términos o la aplicación en cualquier momento. El uso continuado tras
       los cambios implica la aceptación de los nuevos términos.
     </p>
 
-    <h2>10. Contacto</h2>
+    <h2>11. Contacto</h2>
     <p>
       Para consultas, visita la página de
-      <a href={`${import.meta.env.BASE_URL}legal/pensum-mx/soporte`}>soporte</a> o escribe a
+      <a href={`${base}legal/pensum-mx/soporte`}>soporte</a> o escribe a
       <a href="mailto:soporte@mipensum.app">soporte@mipensum.app</a>.
     </p>
   </LegalContent>

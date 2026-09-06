@@ -2,7 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import LegalContent from '../../../components/LegalContent.astro';
 
-const updated = '8 de julio de 2026';
+const updated = '5 de septiembre de 2026';
 const base = import.meta.env.BASE_URL;
 ---
 
@@ -18,7 +18,7 @@ const base = import.meta.env.BASE_URL;
     <h2>Información de la aplicación</h2>
     <ul>
       <li><strong>Nombre:</strong> Pensum RD (PensumRD)</li>
-      <li><strong>Versión:</strong> 0.1.0</li>
+      <li><strong>Versión:</strong> 1.0</li>
       <li><strong>Desarrollador:</strong> mastersuaw</li>
       <li><strong>Identificador:</strong> com.mipensum.app</li>
       <li><strong>Plataformas:</strong> iOS, Android</li>
@@ -67,10 +67,17 @@ const base = import.meta.env.BASE_URL;
       carreras en expansión. Si tu universidad no aparece, puedes solicitarla por correo o GitHub.
     </p>
 
+    <h3>¿Qué es PensumRD Pro?</h3>
+    <p>
+      Es una suscripción auto-renovable (mensual o anual) que desbloquea funciones Pro. El cobro en
+      iOS lo gestiona Apple; puedes cancelar en Ajustes → Suscripciones. Detalles completos en los
+      <a href={`${base}legal/pensum-rd/terminos`}>Términos y condiciones</a>.
+    </p>
+
     <h3>Enlaces legales</h3>
     <ul>
       <li><a href={`${base}legal/pensum-rd/privacidad`}>Política de privacidad</a></li>
-      <li><a href={`${base}legal/pensum-rd/terminos`}>Términos y condiciones</a></li>
+      <li><a href={`${base}legal/pensum-rd/terminos`}>Términos y condiciones (EULA / suscripciones)</a></li>
     </ul>
   </LegalContent>
 </BaseLayout>
