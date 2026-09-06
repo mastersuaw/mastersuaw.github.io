@@ -194,7 +194,7 @@ export const projects: Project[] = [
     name: 'Pensum RD',
     tagline: 'Tu pensum y tu progreso académico universitario',
     description:
-      'Aplicación educativa gratuita (Education) para estudiantes dominicanos: consulta el plan de estudios (pensum) de tu universidad y carrera, marca materias aprobadas o en curso y sigue tu progreso por créditos y cuatrimestre. Disponible en App Store (iOS 17+, desarrollador Rusbel Monegro). Modo invitado offline o sincronización en la nube con cuenta.',
+      'Aplicación educativa gratuita (Education) para estudiantes dominicanos: consulta el plan de estudios (pensum) de tu universidad y carrera, marca materias aprobadas o en curso y sigue tu progreso por créditos y cuatrimestre. Disponible en App Store (iOS 17+, bundle com.mipensum.app) y Google Play (Android, package com.mipensum.mastersuaw); desarrollador Rusbel Monegro. Modo invitado offline o sincronización en la nube con cuenta.',
     bundleId: 'com.mipensum.app',
     version: '1.0',
     platforms: ['iOS 17+', 'Android'],
@@ -214,6 +214,7 @@ export const projects: Project[] = [
     repoUrl: 'https://github.com/mastersuaw/pensumrd',
     stores: {
       ios: 'https://apps.apple.com/us/app/pensum-rd/id6788668407',
+      android: 'https://play.google.com/store/apps/details?id=com.mipensum.mastersuaw',
     },
     legal: {
       privacy: {
