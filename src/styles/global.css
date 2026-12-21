@@ -342,6 +342,29 @@ ol {
   border-color: var(--color-border);
 }
 
+.screenshots-panel {
+  margin-bottom: 1.25rem;
+}
+
+.screenshots {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .screenshots {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.screenshots img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--color-border);
+}
+
 .detail-grid {
   display: grid;
   grid-template-columns: 1fr;

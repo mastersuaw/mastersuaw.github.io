@@ -53,6 +53,19 @@ const base = import.meta.env.BASE_URL;
       </div>
     </div>
 
+    {
+      project.screenshots && project.screenshots.length > 0 && (
+        <div class="detail-panel screenshots-panel">
+          <h3>Capturas</h3>
+          <div class="screenshots">
+            {project.screenshots.map((shot) => (
+              <img src={shot.src} alt={shot.alt} width="700" height="322" loading="lazy" />
+            ))}
+          </div>
+        </div>
+      )
+    }
+
     <div class="detail-grid">
       <div>
         <div class="detail-panel">

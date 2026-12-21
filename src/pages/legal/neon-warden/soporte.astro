@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import LegalContent from '../../../components/LegalContent.astro';
+
+const updated = '20 de diciembre de 2026';
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout
+  title="Soporte — Neon Warden"
+  description="Soporte y contacto para Neon Warden."
+>
+  <LegalContent title="Soporte" appName="Neon Warden" appSlug="neon-warden" updated={updated}>
+    <p>
+      ¿Necesitas ayuda con Neon Warden? Aquí encontrarás las formas de contacto y recursos útiles.
+    </p>
+
+    <h2>Información de la aplicación</h2>
+    <ul>
+      <li><strong>Nombre:</strong> Neon Warden</li>
+      <li><strong>Versión:</strong> 1.0.0</li>
+      <li><strong>Desarrollador:</strong> mastersuaw</li>
+      <li><strong>Identificador:</strong> dev.mastersuaw.neonWarden</li>
+      <li><strong>Plataformas:</strong> iOS, Android</li>
+    </ul>
+
+    <h2>Contacto</h2>
+    <div class="support-card">
+      <p>
+        <strong>Correo de soporte:</strong>
+        <a href="mailto:mastersuaw.dev@gmail.com">mastersuaw.dev@gmail.com</a>
+      </p>
+    </div>
+
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Necesito crear una cuenta?</h3>
+    <p>
+      No. Puedes jugar como invitado. Con una cuenta puedes identificarte en la clasificación en
+      línea.
+    </p>
+
+    <h3>¿Cómo juego en cooperativo?</h3>
+    <p>
+      El cooperativo es de 2 jugadores: uno crea una sala con un código y el otro se une con ese
+      código. Necesitas conexión a internet.
+    </p>
+
+    <h3>¿En qué idiomas está el juego?</h3>
+    <p>Español e inglés. El juego se juega en horizontal en iPhone y iPad.</p>
+
+    <h3>¿Qué pasa si no tengo conexión?</h3>
+    <p>
+      Puedes seguir jugando; las puntuaciones que no se hayan podido enviar a la clasificación se
+      reintentan más tarde.
+    </p>
+
+    <h3>Quiero eliminar mi cuenta o mis datos</h3>
+    <p>Escríbenos al correo de soporte desde la dirección con la que te registraste.</p>
+
+    <h3>Enlaces legales</h3>
+    <ul>
+      <li><a href={`${base}legal/neon-warden/privacidad`}>Política de privacidad</a></li>
+      <li><a href={`${base}legal/neon-warden/terminos`}>Términos y condiciones</a></li>
+    </ul>
+  </LegalContent>
+</BaseLayout>

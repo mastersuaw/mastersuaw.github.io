@@ -15,6 +15,7 @@ export type Project = {
   icon: string;
   features: string[];
   stack: string[];
+  screenshots?: { src: string; alt: string }[];
   repoUrl?: string;
   websiteUrl?: string;
   stores: { ios?: string; android?: string };
@@ -567,6 +568,53 @@ export const projects: Project[] = [
       support: {
         type: 'internal',
         url: `${BASE}legal/saypay/soporte`,
+        label: 'Soporte',
+      },
+    },
+  },
+  {
+    slug: 'neon-warden',
+    name: 'Neon Warden',
+    tagline: 'Shooter de arena cyberpunk: sobrevive a oleadas de drones y mechs',
+    description:
+      'Shooter de arena cyberpunk con vista cenital para iOS y Android. Mueves al warden con un stick, disparas con el otro y usas el dash para esquivar drones y mechs. Incluye modo Supervivencia por oleadas, campaña Historia de 100 capítulos, modo Overdrive sin reloj y cooperativo de 2 jugadores. Juega como invitado o con cuenta, en español e inglés, en horizontal.',
+    bundleId: 'dev.mastersuaw.neonWarden',
+    version: '1.0.0',
+    platforms: ['iOS', 'Android'],
+    icon: `${BASE}images/apps/neon-warden.png`,
+    screenshots: [
+      { src: `${BASE}images/apps/neon-warden/01-inicio.jpg`, alt: 'Pantalla de inicio de Neon Warden' },
+      { src: `${BASE}images/apps/neon-warden/02-combate.jpg`, alt: 'Combate en la arena de Neon Warden' },
+      { src: `${BASE}images/apps/neon-warden/03-armeria.jpg`, alt: 'Armería de Neon Warden' },
+      { src: `${BASE}images/apps/neon-warden/04-historia.jpg`, alt: 'Modo Historia de Neon Warden' },
+    ],
+    features: [
+      'Controles de doble stick (mover y apuntar), dash para esquivar y puntería automática opcional',
+      'Supervivencia: 10 minutos de oleadas crecientes; compras y mejoras armas con los fragmentos de la partida',
+      'Historia: campaña de 100 capítulos con escenario, enemigos y jefe propios, de 1 a 3 estrellas por capítulo',
+      'Overdrive: sin reloj, un jefe cada 5 oleadas y fragmentos x1,5',
+      'Cooperativo de 2 jugadores con sala por código, reanimación del aliado y Asalto de Jefe por fases',
+      'Armería con mejoras permanentes, aspectos, dron de compañía, misiones y recompensas diarias',
+      'Seis arenas: Sector Neón, Páramo de Chatarra, Bóveda Criogénica, Núcleo de Magma, Red Cuántica y Laboratorio Bio-Neón',
+      'Clasificación en línea; entra como invitado o con cuenta',
+      'Disponible en español e inglés; juego en horizontal en iPhone y iPad',
+    ],
+    stack: ['Flutter', 'Dart', 'Flame', 'Supabase', 'Firebase'],
+    stores: {},
+    legal: {
+      privacy: {
+        type: 'internal',
+        url: `${BASE}legal/neon-warden/privacidad`,
+        label: 'Política de privacidad',
+      },
+      terms: {
+        type: 'internal',
+        url: `${BASE}legal/neon-warden/terminos`,
+        label: 'Términos y condiciones',
+      },
+      support: {
+        type: 'internal',
+        url: `${BASE}legal/neon-warden/soporte`,
         label: 'Soporte',
       },
     },
