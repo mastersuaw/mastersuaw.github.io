@@ -2,28 +2,44 @@
 const base = import.meta.env.BASE_URL;
 ---
 
-<section class="hero">
-  <img
-    class="hero-bg"
-    src={`${base}images/hero-bg.svg`}
-    alt=""
-    width="1200"
-    height="400"
-    aria-hidden="true"
-  />
+<section class="hero hero--cyber">
+  <div class="hero-visual" aria-hidden="true">
+    <img
+      class="hero-banner"
+      src={`${base}images/brand/hero-banner.jpg`}
+      alt=""
+      width="1920"
+      height="600"
+      fetchpriority="high"
+    />
+    <div class="hero-overlay"></div>
+    <div class="hero-glow hero-glow--red"></div>
+    <div class="hero-glow hero-glow--cyan"></div>
+    <div class="hero-particles">
+      {Array.from({ length: 12 }).map((_, i) => (
+        <span class="hero-particle" style={`--i: ${i}`} />
+      ))}
+    </div>
+  </div>
   <div class="container hero-content">
-    <p class="hero-tagline">Creador de apps y sitios web</p>
-    <h1>mastersuaw</h1>
+    <img
+      class="hero-logo"
+      src={`${base}images/brand/logo.png`}
+      alt="mastersuaw"
+      width="120"
+      height="120"
+    />
+    <p class="hero-brand-name">mastersuaw</p>
+    <h1 class="hero-headline">Apps Móviles &amp; Juegos</h1>
     <p class="hero-description">
-      Desarrollador independiente de aplicaciones móviles y sitios web. Creo herramientas
-      prácticas, experiencias digitales y productos listos para publicar en las tiendas de Apple y
-      Google.
+      Creador de aplicaciones móviles y juegos. Herramientas prácticas y experiencias listas para
+      Apple y Google Play.
     </p>
     <div class="hero-links">
-      <a href={`${base}#proyectos`} class="btn btn-primary">Ver proyectos</a>
+      <a href={`${base}#proyectos`} class="btn btn-hero-primary">Ver proyectos</a>
       <a
         href="https://github.com/mastersuaw"
-        class="btn btn-outline"
+        class="btn btn-hero-outline"
         target="_blank"
         rel="noopener noreferrer"
       >
@@ -32,3 +48,22 @@ const base = import.meta.env.BASE_URL;
     </div>
   </div>
 </section>
+
+<script>
+  const banner = document.querySelector<HTMLElement>('.hero-banner');
+  const hero = document.querySelector<HTMLElement>('.hero--cyber');
+  if (banner && hero && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        const y = window.scrollY;
+        const offset = Math.min(y * 0.2, 80);
+        banner.style.transform = `scale(1.05) translateY(${offset}px)`;
+        ticking = false;
+      });
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+  }
+</script>
