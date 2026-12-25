@@ -446,6 +446,24 @@ ol {
   pointer-events: none;
 }
 
+.store-btn--beta {
+  border-color: var(--color-accent);
+  background: color-mix(in srgb, var(--color-accent) 12%, var(--color-bg-elevated));
+  font-weight: 600;
+}
+
+.store-btn--beta:hover {
+  background: color-mix(in srgb, var(--color-accent) 20%, var(--color-bg-elevated));
+}
+
+.store-beta-hint {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--color-text-muted, var(--color-text));
+  opacity: 0.85;
+}
+
 .legal-links {
   display: flex;
   flex-direction: column;

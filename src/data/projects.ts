@@ -50,7 +50,9 @@ export const projects: Project[] = [
     ],
     stack: ['SwiftUI', 'Jetpack Compose', 'Kotlin', 'Material 3'],
     repoUrl: 'https://github.com/mastersuaw/anotedomino',
-    stores: {},
+    stores: {
+      ios: 'https://apps.apple.com/us/app/note-domino/id6786920967',
+    },
     legal: {
       privacy: {
         type: 'internal',
@@ -89,7 +91,9 @@ export const projects: Project[] = [
     ],
     stack: ['Next.js', 'React', 'Supabase', 'Kotlin', 'SwiftUI'],
     websiteUrl: 'https://www.creatitek.com',
-    stores: {},
+    stores: {
+      ios: 'https://apps.apple.com/us/app/creatitek/id6784860833',
+    },
     legal: {
       privacy: {
         type: 'external',
@@ -171,7 +175,9 @@ export const projects: Project[] = [
     ],
     stack: ['Flutter', 'Dart', 'Riverpod', 'Drift', 'SQLite', 'RevenueCat'],
     repoUrl: 'https://github.com/mastersuaw/sobrietygarden',
-    stores: {},
+    stores: {
+      ios: 'https://apps.apple.com/us/app/quit-drinking-sobriety-garden/id6787119698',
+    },
     legal: {
       privacy: {
         type: 'internal',
@@ -258,7 +264,9 @@ export const projects: Project[] = [
     ],
     stack: ['SwiftUI', 'Jetpack Compose', 'Kotlin', 'Supabase', 'Next.js'],
     repoUrl: 'https://github.com/mastersuaw/pensumrd',
-    stores: {},
+    stores: {
+      ios: 'https://apps.apple.com/us/app/pensummx-malla-curricular/id6792567598',
+    },
     legal: {
       privacy: {
         type: 'internal',
@@ -300,7 +308,9 @@ export const projects: Project[] = [
     ],
     stack: ['SwiftUI', 'Jetpack Compose', 'Kotlin', 'Next.js', 'Supabase', 'Google Maps', 'Firebase'],
     repoUrl: 'https://github.com/mastersuaw/apagonesrd',
-    stores: {},
+    stores: {
+      ios: 'https://apps.apple.com/us/app/apagones-rd/id6787753887',
+    },
     legal: {
       privacy: {
         type: 'internal',
@@ -340,7 +350,9 @@ export const projects: Project[] = [
     ],
     stack: ['SwiftUI', 'Jetpack Compose', 'Kotlin', 'Material 3', 'OkHttp'],
     repoUrl: 'https://github.com/mastersuaw/pelotainvernal',
-    stores: {},
+    stores: {
+      ios: 'https://apps.apple.com/us/app/pelota-do-beisbol-dominicana/id6793157291',
+    },
     legal: {
       privacy: {
         type: 'internal',
@@ -382,7 +394,9 @@ export const projects: Project[] = [
     ],
     stack: ['SwiftUI', 'Jetpack Compose', 'Kotlin'],
     websiteUrl: 'https://tunominard.com/',
-    stores: {},
+    stores: {
+      ios: 'https://apps.apple.com/us/app/nominard/id6795740925',
+    },
     legal: {
       privacy: {
         type: 'internal',
@@ -424,7 +438,9 @@ export const projects: Project[] = [
       'Offline: sin backend, cuenta ni telemetría; estimación orientativa (no oficial)',
     ],
     stack: ['UIKit', 'Swift', 'Kotlin', 'Material Components'],
-    stores: {},
+    stores: {
+      ios: 'https://apps.apple.com/us/app/prestacionrd/id6797162854',
+    },
     legal: {
       privacy: {
         type: 'internal',
@@ -466,7 +482,9 @@ export const projects: Project[] = [
       'Material de preparación independiente: no es el examen oficial ni está afiliada al INTRANT',
     ],
     stack: ['Flutter', 'Dart', 'go_router', 'SharedPreferences'],
-    stores: {},
+    stores: {
+      ios: 'https://apps.apple.com/us/app/examenrd-teorico-licencia-rd/id6795792963',
+    },
     legal: {
       privacy: {
         type: 'internal',
@@ -509,7 +527,9 @@ export const projects: Project[] = [
     ],
     stack: ['SwiftUI', 'Jetpack Compose', 'Kotlin', 'Supabase', 'SwiftData'],
     repoUrl: 'https://github.com/mastersuaw/ahorrogrid',
-    stores: {},
+    stores: {
+      ios: 'https://apps.apple.com/us/app/ahorrogrid/id6799778074',
+    },
     legal: {
       privacy: {
         type: 'internal',
@@ -553,7 +573,9 @@ export const projects: Project[] = [
     ],
     stack: ['SwiftUI', 'Jetpack Compose', 'SwiftData', 'Room', 'WidgetKit', 'StoreKit', 'Play Billing'],
     repoUrl: 'https://github.com/mastersuaw/saypay',
-    stores: {},
+    stores: {
+      ios: 'https://apps.apple.com/us/app/saypay-recordatorio-de-pago/id6801893469',
+    },
     legal: {
       privacy: {
         type: 'internal',

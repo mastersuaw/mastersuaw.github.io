@@ -1,5 +1,6 @@
 ---
 import type { Project } from '../data/projects';
+import { getBetaFormUrl, projectNeedsBetaCta } from '../data/betaForm';
 
 interface Props {
   project: Project;
@@ -8,6 +9,8 @@ interface Props {
 const { project } = Astro.props;
 const hasIos = Boolean(project.stores.ios);
 const hasAndroid = Boolean(project.stores.android);
+const showBeta = projectNeedsBetaCta(project);
+const betaUrl = getBetaFormUrl(project.slug);
 ---
 
 <div class="store-buttons">
@@ -35,6 +38,21 @@ const hasAndroid = Boolean(project.stores.android);
       >
         Descargar en Google Play
       </a>
+    ) : showBeta ? (
+      <>
+        <a
+          href={betaUrl}
+          class="store-btn store-btn--beta"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Beta en Android
+        </a>
+        <p class="store-beta-hint">
+          Pide invitación a la prueba cerrada o lista de espera en Google Play. Usaremos tu correo
+          y WhatsApp solo para enviarte el enlace de instalación.
+        </p>
+      </>
     ) : (
       <span class="store-btn disabled">Google Play — Próximamente</span>
     )
