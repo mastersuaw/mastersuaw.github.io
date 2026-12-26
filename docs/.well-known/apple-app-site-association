@@ -1,0 +1,20 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "Q3ADQYFVQ2.dev.mastersuaw.neonWarden",
+        "paths": [
+          "/portafolio/apps/neon-warden/*",
+          "/clip/survival",
+          "/clip/survival/*"
+        ]
+      }
+    ]
+  },
+  "appclips": {
+    "apps": [
+      "Q3ADQYFVQ2.dev.mastersuaw.neonWarden.Clip"
+    ]
+  }
+}

@@ -9,11 +9,14 @@
  * Assumption: the publishing repo is a user/org site (`mastersuaw.github.io`),
  * not a project site named `portafolio` (which can only serve under /portafolio/).
  */
-import { access, mkdir, readdir, rename, rm, writeFile, copyFile } from 'node:fs/promises';
+import { access, cp, mkdir, readdir, rename, rm, stat, writeFile, copyFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const OUT = 'docs';
 const STAGING = '.pages-staging';
+
+/** Paths served at https://mastersuaw.github.io/<path> (not under /portafolio/). */
+const ROOT_SITE_PATHS = new Set(['app-ads.txt', '.well-known', 'clip']);
 
 async function exists(path) {
   try {
@@ -22,6 +25,21 @@ async function exists(path) {
   } catch {
     return false;
   }
+}
+
+async function copyFromPublic(name) {
+  const from = join('public', name);
+  const to = join(STAGING, name);
+  if (!(await exists(from))) {
+    return false;
+  }
+  const info = await stat(from);
+  if (info.isDirectory()) {
+    await cp(from, to, { recursive: true });
+  } else {
+    await copyFile(from, to);
+  }
+  return true;
 }
 
 async function main() {
@@ -35,8 +53,8 @@ async function main() {
   const entries = await readdir(OUT, { withFileTypes: true });
   for (const entry of entries) {
     const from = join(OUT, entry.name);
-    if (entry.name === 'app-ads.txt') {
-      await rename(from, join(STAGING, 'app-ads.txt'));
+    if (ROOT_SITE_PATHS.has(entry.name)) {
+      await rename(from, join(STAGING, entry.name));
       continue;
     }
     // .nojekyll is recreated at the artifact root below
@@ -48,10 +66,15 @@ async function main() {
   }
 
   if (!(await exists(join(STAGING, 'app-ads.txt')))) {
-    if (!(await exists('public/app-ads.txt'))) {
+    if (!(await copyFromPublic('app-ads.txt'))) {
       throw new Error('public/app-ads.txt is missing; cannot place it at site root.');
     }
-    await copyFile('public/app-ads.txt', join(STAGING, 'app-ads.txt'));
+  }
+
+  for (const name of ['.well-known', 'clip']) {
+    if (!(await exists(join(STAGING, name)))) {
+      await copyFromPublic(name);
+    }
   }
 
   await writeFile(
@@ -79,6 +102,8 @@ async function main() {
 
   console.log('GitHub Pages artifact ready:');
   console.log('  /app-ads.txt');
+  console.log('  /.well-known/apple-app-site-association');
+  console.log('  /clip/survival/');
   console.log('  /index.html  → redirect to /portafolio/');
   console.log('  /portafolio/ → portfolio site');
 }

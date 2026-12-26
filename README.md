@@ -30,6 +30,8 @@ Este sitio está pensado para publicarse como **user site** en la raíz de `http
 | URL | Contenido |
 | --- | --- |
 | `https://mastersuaw.github.io/app-ads.txt` | Archivo para Meta/Facebook ads |
+| `https://mastersuaw.github.io/.well-known/apple-app-site-association` | AASA (Neon Warden Universal Links / App Clip) |
+| `https://mastersuaw.github.io/clip/survival/` | Landing App Clip (Neon Warden) |
 | `https://mastersuaw.github.io/` | Redirect a `/portafolio/` |
 | `https://mastersuaw.github.io/portafolio/` | Portfolio (inicio) |
 | `https://mastersuaw.github.io/portafolio/apps/...` | Detalle de apps |
@@ -40,6 +42,8 @@ El comando `npm run build` ejecuta Astro (`base: '/portafolio/'`) y luego `scrip
 ```
 docs/
 ├── app-ads.txt          ← raíz del dominio
+├── .well-known/apple-app-site-association
+├── clip/survival/index.html
 ├── index.html           ← redirect → /portafolio/
 ├── .nojekyll
 └── portafolio/          ← sitio Astro
