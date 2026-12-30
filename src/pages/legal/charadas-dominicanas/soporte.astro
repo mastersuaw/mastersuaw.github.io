@@ -1,0 +1,97 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import LegalContent from '../../../components/LegalContent.astro';
+
+const updated = '29 de diciembre de 2026';
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout
+  title="Soporte — Charadas Dominicanas"
+  description="Soporte y contacto para Charadas Dominicanas."
+>
+  <LegalContent
+    title="Soporte"
+    appName="Charadas Dominicanas"
+    appSlug="charadas-dominicanas"
+    updated={updated}
+  >
+
+    <p>
+      ¿Necesitas ayuda con Charadas Dominicanas? Aquí encontrarás las formas de contacto y recursos
+      útiles.
+    </p>
+
+    <h2>Información de la aplicación</h2>
+    <ul>
+      <li><strong>Nombre:</strong> Charadas Dominicanas</li>
+      <li><strong>Versión:</strong> 1.0.0</li>
+      <li><strong>Desarrollador:</strong> mastersuaw</li>
+      <li><strong>Identificador en iOS:</strong> dev.mastersuaw.charadasDominicanas</li>
+      <li><strong>Identificador en Android:</strong> dev.mastersuaw.charadas_dominicanas</li>
+      <li><strong>Plataformas:</strong> iOS, Android</li>
+    </ul>
+
+    <h2>Contacto</h2>
+    <div class="support-card">
+      <p>
+        <strong>Correo de soporte:</strong>
+        <a href="mailto:mastersuaw.dev@gmail.com">mastersuaw.dev@gmail.com</a>
+      </p>
+    </div>
+
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cómo se juega?</h3>
+    <p>
+      Formen de 2 a 4 equipos. Cada equipo juega 3 rondas de 60 segundos. Una persona se pone el
+      teléfono en la frente, en horizontal, y su equipo describe o actúa la carta para que la adivine.
+      Cada acierto suma un punto. También puedes consultar <strong>Cómo se juega</strong> en la
+      pantalla de inicio.
+    </p>
+
+    <h3>¿Qué hago si la inclinación no responde?</h3>
+    <p>
+      Durante la cuenta regresiva, mantén el teléfono quieto en la frente para que se calibre. Bájalo
+      para marcar un acierto y súbelo para pasar, y vuelve al centro antes de la próxima carta. También
+      puedes tocar la mitad izquierda de la pantalla para pasar y la mitad derecha para marcar un
+      acierto.
+    </p>
+
+    <h3>¿Puedo corregir una carta?</h3>
+    <p>
+      Sí. Al terminar la ronda aparece el repaso: toca una carta para cambiarla entre acierto y
+      pasada antes de confirmar.
+    </p>
+
+    <h3>¿Necesito internet o una cuenta?</h3>
+    <p>No. Todas las cartas están incluidas en la aplicación y se juega sin conexión ni cuenta.</p>
+
+    <h3>¿En qué idiomas está el juego?</h3>
+    <p>En español.</p>
+
+    <h3>¿Cómo quito el sonido?</h3>
+    <p>
+      En la pantalla de inicio, toca el botón de sonido que está al lado de
+      <strong>Cómo se juega</strong>.
+    </p>
+
+    <h3>¿Por qué se repiten algunas cartas?</h3>
+    <p>
+      Cuando salen todas las cartas de una categoría, el mazo se vuelve a barajar y comienza un nuevo
+      ciclo.
+    </p>
+
+    <h3>Quiero eliminar mis datos</h3>
+    <p>
+      Los datos se guardan solo en tu dispositivo. Puedes eliminarlos desinstalando la aplicación o,
+      en Android, borrando los datos de la aplicación desde los ajustes del sistema.
+    </p>
+
+    <h3>Enlaces legales</h3>
+    <ul>
+      <li><a href={`${base}legal/charadas-dominicanas/privacidad`}>Política de privacidad</a></li>
+      <li><a href={`${base}legal/charadas-dominicanas/terminos`}>Términos y condiciones</a></li>
+    </ul>
+
+  </LegalContent>
+</BaseLayout>

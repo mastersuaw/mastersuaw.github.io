@@ -11,6 +11,7 @@ Sitio web estático del desarrollador **mastersuaw**. Portfolio de aplicaciones 
 - **Creatitek** — E-commerce de sublimación (iOS / Android / Web)
 - **Leonida Guia** — Guía no oficial de GTA VI (iOS / Android)
 - **Neon Warden** — Shooter de arena cyberpunk (iOS / Android)
+- **Charadas Dominicanas** — Juego de charadas por equipos, sin internet (iOS / Android)
 
 ## Desarrollo local
 

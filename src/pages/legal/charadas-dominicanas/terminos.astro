@@ -1,0 +1,82 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import LegalContent from '../../../components/LegalContent.astro';
+
+const updated = '29 de diciembre de 2026';
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout
+  title="Términos y condiciones — Charadas Dominicanas"
+  description="Términos y condiciones de uso de Charadas Dominicanas."
+>
+  <LegalContent
+    title="Términos y condiciones"
+    appName="Charadas Dominicanas"
+    appSlug="charadas-dominicanas"
+    updated={updated}
+  >
+
+    <p>
+      Al descargar o utilizar <strong>Charadas Dominicanas</strong>, aceptas los siguientes términos y
+      condiciones.
+    </p>
+
+    <h2>1. Descripción del servicio</h2>
+    <p>
+      Charadas Dominicanas es un juego de charadas por equipos para jugar en un mismo teléfono, sin
+      conexión a internet. Se proporciona «tal cual» para entretenimiento personal.
+    </p>
+
+    <h2>2. Nombres de equipos y contenido compartido</h2>
+    <p>
+      Eres responsable de los nombres que escribas para los equipos y de los resultados que decidas
+      compartir con otras personas. Usa nombres que no sean ofensivos ni suplanten a otras personas.
+    </p>
+
+    <h2>3. Uso permitido</h2>
+    <p>Puedes usar el juego para fines personales. No está permitido:</p>
+    <ul>
+      <li>Modificar, descompilar o realizar ingeniería inversa de la aplicación</li>
+      <li>Redistribuir la aplicación sin autorización del desarrollador</li>
+    </ul>
+    <p>Sujeta bien el teléfono cuando lo inclines para marcar un acierto o pasar una carta.</p>
+
+    <h2>4. Puntos y datos locales</h2>
+    <p>
+      Los puntos de las partidas no tienen valor monetario. La versión actual no incluye anuncios ni
+      compras dentro de la aplicación. Los nombres de los equipos y los ajustes guardados se pierden
+      si desinstalas la aplicación o borras sus datos.
+    </p>
+
+    <h2>5. Controles</h2>
+    <p>
+      El control por inclinación depende del acelerómetro del dispositivo. Si el dispositivo no tiene
+      ese sensor o la inclinación no responde, puedes jugar tocando la pantalla.
+    </p>
+
+    <h2>6. Propiedad intelectual</h2>
+    <p>
+      El juego, su contenido, arte, audio y código son propiedad de mastersuaw, salvo componentes de
+      terceros con sus licencias respectivas. Todos los derechos reservados.
+    </p>
+
+    <h2>7. Limitación de responsabilidad</h2>
+    <p>
+      En la medida permitida por la ley, el desarrollador no será responsable de daños indirectos
+      derivados del uso del juego o de la pérdida de los datos locales.
+    </p>
+
+    <h2>8. Cambios</h2>
+    <p>
+      Podemos actualizar estos términos. El uso continuado del juego implica la aceptación de la
+      versión vigente.
+    </p>
+
+    <h2>9. Contacto</h2>
+    <p>
+      Escribe a <a href="mailto:mastersuaw.dev@gmail.com">mastersuaw.dev@gmail.com</a> o visita la <a href={`${base}legal/charadas-dominicanas/soporte`}>página de soporte</a>.
+    </p>
+
+  </LegalContent>
+</BaseLayout>

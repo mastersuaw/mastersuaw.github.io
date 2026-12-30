@@ -15,7 +15,7 @@ export type Project = {
   icon: string;
   features: string[];
   stack: string[];
-  screenshots?: { src: string; alt: string }[];
+  screenshots?: { src: string; alt: string; width?: number; height?: number }[];
   repoUrl?: string;
   websiteUrl?: string;
   stores: { ios?: string; android?: string };
@@ -637,6 +637,56 @@ export const projects: Project[] = [
       support: {
         type: 'internal',
         url: `${BASE}legal/neon-warden/soporte`,
+        label: 'Soporte',
+      },
+    },
+  },
+  {
+    slug: 'charadas-dominicanas',
+    name: 'Charadas Dominicanas',
+    tagline: 'El teléfono en la frente y el coro adivinando',
+    description:
+      'Juego de charadas por equipos para iOS y Android. Una persona se pone el teléfono en la frente y su equipo le describe o actúa palabras y situaciones dominicanas para que las adivine antes de que se acabe el tiempo. Incluye 240 cartas en 6 categorías y se juega sin conexión a internet.',
+    bundleId: 'dev.mastersuaw.charadasDominicanas',
+    version: '1.0.0',
+    platforms: ['iOS', 'Android'],
+    icon: `${BASE}images/apps/charadas-dominicanas.png`,
+    screenshots: [
+      { src: `${BASE}images/apps/charadas-dominicanas/01-preparar.jpg`, alt: 'Preparación de una ronda de Charadas Dominicanas con el teléfono en horizontal', width: 1400, height: 644 },
+      { src: `${BASE}images/apps/charadas-dominicanas/02-ronda.jpg`, alt: 'Ronda en curso de Charadas Dominicanas con una carta y las opciones de pasar o acertar', width: 1400, height: 644 },
+      { src: `${BASE}images/apps/charadas-dominicanas/03-inicio.jpg`, alt: 'Pantalla de inicio de Charadas Dominicanas', width: 720, height: 1565 },
+      { src: `${BASE}images/apps/charadas-dominicanas/04-categorias.jpg`, alt: 'Selección de categoría y modo de juego en Charadas Dominicanas', width: 720, height: 1565 },
+      { src: `${BASE}images/apps/charadas-dominicanas/05-repaso.jpg`, alt: 'Repaso de cartas acertadas y pasadas en Charadas Dominicanas', width: 720, height: 1565 },
+      { src: `${BASE}images/apps/charadas-dominicanas/06-ganador.jpg`, alt: 'Marcador final y equipo ganador en Charadas Dominicanas', width: 720, height: 1565 },
+    ],
+    features: [
+      'Partidas de 2 a 4 equipos en un mismo teléfono, con nombres personalizados: 3 rondas por equipo',
+      'Rondas de 60 segundos en horizontal, después de una cuenta regresiva de 3, 2, 1; puedes pausar la ronda',
+      'Modos «Descríbelo» (dar pistas hablando, sin decir la palabra) y «Actúalo» (solo gestos)',
+      '240 cartas en 6 categorías de 40: Comida, En la calle, Dichos y expresiones, Personajes del barrio, Navidad y Situaciones para actuar',
+      'Baja el teléfono para marcar un acierto y súbelo para pasar; también puedes tocar la pantalla',
+      'Cada acierto suma un punto, y al terminar la ronda puedes corregir las cartas en el repaso',
+      'Las cartas no se repiten hasta agotar su categoría',
+      'Marcador final con opción de jugar otra vez o compartir el resultado como imagen y texto',
+      'Efectos de sonido que se pueden quitar y vibración',
+      'En español, sin internet, sin cuenta, sin anuncios y sin compras dentro de la app',
+    ],
+    stack: ['Flutter', 'Dart'],
+    stores: {},
+    legal: {
+      privacy: {
+        type: 'internal',
+        url: `${BASE}legal/charadas-dominicanas/privacidad`,
+        label: 'Política de privacidad',
+      },
+      terms: {
+        type: 'internal',
+        url: `${BASE}legal/charadas-dominicanas/terminos`,
+        label: 'Términos y condiciones',
+      },
+      support: {
+        type: 'internal',
+        url: `${BASE}legal/charadas-dominicanas/soporte`,
         label: 'Soporte',
       },
     },

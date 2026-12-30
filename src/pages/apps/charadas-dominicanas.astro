@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AppDetail from '../../components/AppDetail.astro';
+import { getProjectBySlug } from '../../data/projects';
+
+const project = getProjectBySlug('charadas-dominicanas');
+if (!project) throw new Error('Proyecto no encontrado');
+---
+
+<BaseLayout title={project.name} description={project.description}>
+  <div class="charadas-page">
+    <AppDetail project={project} />
+  </div>
+</BaseLayout>
+
+<style>
+  .charadas-page :global(.screenshots) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+    align-items: center;
+  }
+
+  .charadas-page :global(.screenshots img) {
+    display: block;
+    object-fit: contain;
+  }
+
+  .charadas-page :global(.screenshots img:nth-child(-n + 2)) {
+    grid-column: span 2;
+    align-self: start;
+  }
+
+  @media (min-width: 640px) {
+    .charadas-page :global(.screenshots) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .charadas-page :global(.screenshots img:nth-child(-n + 2)) {
+      grid-column: span 2;
+    }
+  }
+</style>
