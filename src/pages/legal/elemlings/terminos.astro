@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import LegalContent from '../../../components/LegalContent.astro';
+
+const updated = '30 de diciembre de 2026';
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout
+  title="Términos y condiciones — Elemlings"
+  description="Términos y condiciones de uso de Elemlings."
+>
+  <LegalContent
+    title="Términos y condiciones"
+    appName="Elemlings"
+    appSlug="elemlings"
+    updated={updated}
+  >
+
+    <p>Al descargar o utilizar <strong>Elemlings</strong>, aceptas los siguientes términos y condiciones.</p>
+
+    <h2>1. Descripción del servicio</h2>
+    <p>Elemlings es un juego de estrategia en el que te enfrentas a la máquina con criaturas elementales, sin conexión a internet. Se proporciona «tal cual» para entretenimiento personal.</p>
+
+    <h2>2. Contenido compartido</h2>
+    <p>Eres responsable de las imágenes de resultados que decidas compartir con otras personas y del servicio que elijas para hacerlo.</p>
+
+    <h2>3. Uso permitido</h2>
+    <p>Puedes usar el juego para fines personales. No está permitido:</p>
+    <ul>
+      <li>Modificar, descompilar o realizar ingeniería inversa de la aplicación</li>
+      <li>Redistribuir la aplicación sin autorización del desarrollador</li>
+    </ul>
+
+    <h2>4. Récords y datos locales</h2>
+    <p>Los récords, las criaturas y las reacciones del juego no tienen valor monetario. La versión actual no incluye anuncios ni compras dentro de la aplicación, y no se vende poder. Tus preferencias, tu récord y el libro de reacciones se pierden si desinstalas la aplicación o borras sus datos.</p>
+
+    <h2>5. Propiedad intelectual</h2>
+    <p>El juego, su contenido, arte, audio y código son propiedad de mastersuaw, salvo componentes de terceros con sus licencias respectivas. Todos los derechos reservados.</p>
+
+    <h2>6. Limitación de responsabilidad</h2>
+    <p>En la medida permitida por la ley, el desarrollador no será responsable de daños indirectos derivados del uso del juego o de la pérdida de los datos locales.</p>
+
+    <h2>7. Cambios</h2>
+    <p>Podemos actualizar estos términos. El uso continuado del juego implica la aceptación de la versión vigente.</p>
+
+    <h2>8. Contacto</h2>
+    <p>Escribe a <a href="mailto:mastersuaw.dev@gmail.com">mastersuaw.dev@gmail.com</a> o visita la <a href={`${base}legal/elemlings/soporte`}>página de soporte</a>.</p>
+
+  </LegalContent>
+</BaseLayout>

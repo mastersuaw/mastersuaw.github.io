@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import LegalContent from '../../../components/LegalContent.astro';
+
+const updated = '30 de diciembre de 2026';
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout
+  title="Soporte — Elemlings"
+  description="Soporte y contacto para Elemlings."
+>
+  <LegalContent
+    title="Soporte"
+    appName="Elemlings"
+    appSlug="elemlings"
+    updated={updated}
+  >
+
+    <p>¿Necesitas ayuda con Elemlings? Aquí encontrarás las formas de contacto y recursos útiles.</p>
+
+    <h2>Información de la aplicación</h2>
+    <ul>
+      <li><strong>Nombre:</strong> Elemlings</li>
+      <li><strong>Versión:</strong> 1.0.0</li>
+      <li><strong>Desarrollador:</strong> mastersuaw</li>
+      <li><strong>Identificador:</strong> dev.mastersuaw.elemlings</li>
+      <li><strong>Plataformas:</strong> iOS (próximamente en App Store)</li>
+    </ul>
+
+    <h2>Contacto</h2>
+    <div class="support-card">
+      <p><strong>Correo de soporte:</strong> <a href="mailto:mastersuaw.dev@gmail.com">mastersuaw.dev@gmail.com</a></p>
+    </div>
+
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Cómo se juega?</h3>
+    <p>Durante la preparación, compra criaturas y colócalas en el tablero de 4×3. Arrastra dos criaturas iguales para fusionarlas y pon elementos distintos lado a lado para provocar reacciones. Tus criaturas defienden tu cristal de los Nulos. El tutorial del inicio explica cada paso.</p>
+
+    <h3>¿Dónde veo las reacciones que descubrí?</h3>
+    <p>En el libro de reacciones, que puedes abrir desde la pantalla de inicio. Hay 8 reacciones por descubrir.</p>
+
+    <h3>¿Necesito internet o una cuenta?</h3>
+    <p>No. Elemlings se juega contra la máquina, sin conexión y sin cuenta.</p>
+
+    <h3>¿En qué idiomas está el juego?</h3>
+    <p>En español e inglés. Puedes cambiar el idioma con el botón de idioma de la pantalla de inicio o de la partida.</p>
+
+    <h3>¿Cómo pauso una partida?</h3>
+    <p>Toca el botón de pausa durante la partida. Desde ahí puedes seguir, reiniciar o volver al inicio, y cambiar el sonido, la música y la vibración.</p>
+
+    <h3>¿Cómo quito el sonido, la música o la vibración?</h3>
+    <p>Usa los botones de la parte inferior de la pantalla de inicio o los del panel de pausa. El sonido y la música se activan por separado.</p>
+
+    <h3>Quiero eliminar mis datos</h3>
+    <p>Los datos se guardan solo en tu dispositivo. Puedes eliminarlos desinstalando la aplicación o, en Android, borrando los datos de la aplicación desde los ajustes del sistema.</p>
+
+    <h3>Enlaces legales</h3>
+    <ul>
+      <li><a href={`${base}legal/elemlings/privacidad`}>Política de privacidad</a></li>
+      <li><a href={`${base}legal/elemlings/terminos`}>Términos y condiciones</a></li>
+    </ul>
+
+  </LegalContent>
+</BaseLayout>

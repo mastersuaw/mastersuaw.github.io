@@ -12,6 +12,7 @@ Sitio web estático del desarrollador **mastersuaw**. Portfolio de aplicaciones 
 - **Leonida Guia** — Guía no oficial de GTA VI (iOS / Android)
 - **Neon Warden** — Shooter de arena cyberpunk (iOS / Android)
 - **Charadas Dominicanas** — Juego de charadas por equipos, sin internet (iOS / Android)
+- **Elemlings** — Duelo de criaturas elementales contra la máquina, sin internet (iOS)
 
 ## Desarrollo local
 

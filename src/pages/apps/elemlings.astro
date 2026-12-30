@@ -1,0 +1,75 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AppDetail from '../../components/AppDetail.astro';
+import { getProjectBySlug } from '../../data/projects';
+
+const project = getProjectBySlug('elemlings');
+if (!project) throw new Error('Proyecto no encontrado');
+---
+
+<BaseLayout title={project.name} description={project.description}>
+  <div class="elemlings-page">
+    <AppDetail project={project} />
+    <section class="container elemlings-details">
+      <h2>Un duelo de unos 3 minutos en un bosque mágico</h2>
+      <p>
+        Cuando dos elementos distintos se tocan, provocan una reacción. Hay 8 por descubrir: Vapor,
+        Lava, Incendio, Lodo, Bosque, Descarga, Tormenta y Tormenta de arena. Cada una cambia el combate.
+      </p>
+      <h3>Cómo se juega</h3>
+      <ul>
+        <li>Compra criaturas en la tienda durante la preparación.</li>
+        <li>Arrastra dos criaturas iguales para fusionarlas en una más fuerte.</li>
+        <li>Pon elementos distintos lado a lado para preparar reacciones.</li>
+        <li>Guarda o vende criaturas para ajustar tu tablero antes de cada combate.</li>
+      </ul>
+      <h3>Defiende tu cristal y vence al Gran Nulo</h3>
+      <p>
+        Tus criaturas luchan para proteger tu cristal mientras la máquina envía a sus Nulos. Después
+        de la ronda 8, gana quien tenga más vida de cristal. El Gran Nulo aparece en las rondas 4 y 8.
+      </p>
+      <h3>Juego justo</h3>
+      <p>
+        Juegas contra la máquina, sin partidas en línea, y no se vende poder. Cada partida se decide
+        por tus fusiones, tus reacciones y tus decisiones. Elige entre tres niveles de la máquina:
+        Fácil, Normal y Difícil. Disponible en español e inglés.
+      </p>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .elemlings-page :global(.screenshots) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+    align-items: start;
+  }
+  .elemlings-page :global(.screenshots img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+  @media (min-width: 640px) {
+    .elemlings-page :global(.screenshots) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+  }
+  .elemlings-details {
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+    line-height: 1.65;
+  }
+  .elemlings-details h3 {
+    margin-top: 1.5rem;
+  }
+  .elemlings-details p,
+  .elemlings-details ul {
+    margin-top: 0.6rem;
+  }
+  .elemlings-details ul {
+    padding-left: 1.4rem;
+    list-style: disc;
+  }
+</style>

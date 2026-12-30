@@ -691,6 +691,56 @@ export const projects: Project[] = [
       },
     },
   },
+  {
+    slug: 'elemlings',
+    name: 'Elemlings',
+    tagline: 'Fusiona criaturas, combina elementos y provoca reacciones',
+    description:
+      'Duelo vertical de unos 3 minutos contra la máquina, sin conexión. Compra criaturas elementales, fusiona las iguales en un tablero de 4×3 y defiende tu cristal de los Nulos. Combina elementos distintos para provocar reacciones en un bosque mágico.',
+    bundleId: 'dev.mastersuaw.elemlings',
+    version: '1.0.0',
+    platforms: ['iOS'],
+    icon: `${BASE}images/apps/elemlings.jpg`,
+    screenshots: [
+      { src: `${BASE}images/apps/elemlings/01-merge.jpg`, alt: 'Tutorial de Elemlings que muestra cómo fusionar dos criaturas iguales', width: 600, height: 1304 },
+      { src: `${BASE}images/apps/elemlings/02-reactions.jpg`, alt: 'Combate de Elemlings con una reacción de vapor entre criaturas de fuego y agua', width: 600, height: 1304 },
+      { src: `${BASE}images/apps/elemlings/03-reaction-book.jpg`, alt: 'Libro de reacciones de Elemlings con las reacciones descubiertas', width: 600, height: 1304 },
+      { src: `${BASE}images/apps/elemlings/04-crystal.jpg`, alt: 'Tutorial de Elemlings sobre la defensa del cristal', width: 600, height: 1304 },
+      { src: `${BASE}images/apps/elemlings/05-great-null.jpg`, alt: 'Combate de Elemlings contra el Gran Nulo en la ronda 4', width: 600, height: 1304 },
+      { src: `${BASE}images/apps/elemlings/06-fair-play.jpg`, alt: 'Pantalla de inicio de Elemlings con el bosque mágico y los niveles de la máquina', width: 600, height: 1304 },
+    ],
+    features: [
+      'Seis elementos: fuego, agua, aire, tierra, planta y rayo',
+      'Ocho reacciones al colocar elementos distintos lado a lado: Vapor, Lava, Incendio, Lodo, Bosque, Descarga, Tormenta y Tormenta de arena',
+      'Fusión de criaturas iguales para hacerlas más fuertes',
+      'Vista previa de las reacciones mientras arrastras una criatura',
+      'El Gran Nulo aparece en las rondas 4 y 8',
+      'Tres niveles de la máquina: Fácil, Normal y Difícil',
+      'Libro de reacciones, récord y tutorial',
+      'Resultado de la partida que puedes compartir como imagen',
+      'Pausa durante la partida, y controles separados para sonido, música y vibración',
+      'En español e inglés, sin internet, sin cuenta, sin anuncios y sin compras dentro de la app',
+    ],
+    stack: ['Flutter', 'Dart', 'Flame'],
+    stores: {},
+    legal: {
+      privacy: {
+        type: 'internal',
+        url: `${BASE}legal/elemlings/privacidad`,
+        label: 'Política de privacidad',
+      },
+      terms: {
+        type: 'internal',
+        url: `${BASE}legal/elemlings/terminos`,
+        label: 'Términos y condiciones',
+      },
+      support: {
+        type: 'internal',
+        url: `${BASE}legal/elemlings/soporte`,
+        label: 'Soporte',
+      },
+    },
+  },
 ];
 
 export function getProjectBySlug(slug: string): Project | undefined {
